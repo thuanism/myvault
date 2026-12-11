@@ -11,10 +11,14 @@
             "id": "cd5b64d5787e1fe7",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "2026-11-25.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "2026-11-25"
             }
           }
         ]
@@ -113,6 +117,7 @@
         "state": {
           "type": "backlink",
           "state": {
+            "file": "2026-11-25.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -131,6 +136,7 @@
         "state": {
           "type": "outgoing-link",
           "state": {
+            "file": "2026-11-25.md",
             "linksCollapsed": false,
             "unlinkedCollapsed": true
           },
@@ -144,6 +150,7 @@
         "state": {
           "type": "outline",
           "state": {
+            "file": "2026-11-25.md",
             "followCursor": false,
             "showSearch": false,
             "searchQuery": ""
@@ -164,7 +171,6 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false,
       "gitsync-portal:Open GitSync Portal": false
     }
   },
